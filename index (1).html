@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tharshini G S — Data Analyst & AI Builder</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#faf6f4;--card:#fff;--ink:#2a1218;--mute:#6f5a5f;--wine:#7b1e3a;--line:#e8d9dc;--glow:#7b1e3a14}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#120709;--card:#1c0d11;--ink:#f3e8ea;--mute:#a89096;--wine:#e0839d;--line:#3a1e26;--glow:#e0839d1a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#120709;--card:#1c0d11;--ink:#f3e8ea;--mute:#a89096;--wine:#e0839d;--line:#3a1e26;--glow:#e0839d1a}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+nav{position:sticky;top:env(safe-area-inset-top,0px);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(20px,5vw);background:var(--bg);border-bottom:1px solid var(--line);z-index:5;font-size:14px}
+nav b{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--wine)}
+nav div{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--wine)}
+main{max-width:1000px;margin:0 auto;padding:0 max(20px,5vw)}
+.hero{padding:90px 0 60px;background:radial-gradient(600px 300px at 85% 10%,var(--glow),transparent)}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--wine)}
+.hero h1{font-size:clamp(46px,9vw,92px);margin:14px 0}
+.hero h1 i{color:var(--wine)}
+.hero p{max-width:620px;color:var(--mute);font-size:18px}
+.btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:11px 22px;border-radius:99px;border:1px solid var(--wine);text-decoration:none;font-size:15px}
+.btn.f{background:var(--wine);color:var(--bg)}
+.formula{margin-top:40px;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--mute);font-size:20px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:10px}
+.facts div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card)}
+.facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--wine);line-height:1}
+.facts span{font-size:13px;color:var(--mute)}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(32px,5vw,46px);margin-bottom:28px}
+h2 span{color:var(--wine);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:26px;margin-bottom:6px}
+.card small{display:block;color:var(--wine);margin-bottom:10px;font-size:13px;letter-spacing:.05em}
+.card p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.tag{display:inline-block;font-size:12px;padding:3px 11px;margin:0 6px 6px 0;border:1px solid var(--line);border-radius:99px;color:var(--wine)}
+.tl{border-left:1px solid var(--wine);padding-left:22px;margin-left:4px}
+.tl>div{margin-bottom:30px;position:relative}
+.tl>div:before{content:"";position:absolute;left:-28px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--wine)}
+.tl h3{font-size:25px}.tl small{color:var(--mute)}
+.tl ul{margin:8px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.tl li{margin-bottom:4px}
+.tl p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}
+@media(max-width:720px){.about{grid-template-columns:1fr}}
+.cert{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cert b{font-weight:500}.cert span{color:var(--mute);font-size:14px}
+.cert em{color:var(--wine);font-family:'Cormorant Garamond',serif;font-size:20px;font-style:normal}
+footer{padding:50px 0 60px;text-align:center;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+#tg{background:none;border:1px solid var(--line);color:var(--mute);border-radius:99px;padding:4px 12px;cursor:pointer;font:inherit;font-size:13px}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,30px) scale(1.15)}}
+@keyframes blink{50%{opacity:0}}
+.hero{position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:-100px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 70%);animation:drift 12s ease-in-out infinite;pointer-events:none}
+.hero>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero>:nth-child(2){animation-delay:.12s}.hero>:nth-child(3){animation-delay:.24s}.hero>:nth-child(4){animation-delay:.36s}.hero>:nth-child(5){animation-delay:.5s}
+.cur{display:inline-block;width:2px;height:.9em;background:var(--wine);margin-left:4px;vertical-align:-.05em;animation:blink 1s steps(1) infinite}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.card,.facts div{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.card:hover,.facts div:hover{transform:translateY(-6px);border-color:var(--wine);box-shadow:0 14px 30px var(--glow)}
+.btn{transition:transform .25s ease,background .25s ease,color .25s ease}
+.btn:hover{transform:translateY(-3px)}
+.btn:not(.f):hover{background:var(--wine);color:var(--bg)}
+nav a:not(#tg){position:relative}
+nav a:not(#tg):after{content:"";position:absolute;left:0;bottom:-3px;height:1px;width:100%;background:var(--wine);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+nav a:not(#tg):hover:after{transform:scaleX(1)}
+.tag{transition:background .25s ease,color .25s ease}
+.tag:hover{background:var(--wine);color:var(--bg)}
+.tl>div:before{transition:box-shadow .4s ease}
+.tl>div.in:before{box-shadow:0 0 0 6px var(--glow)}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--wine);transform:scaleX(0);transform-origin:left;z-index:20}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><b>Tharsh</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a><button id="tg" type="button">Theme</button></div></nav>
+<main>
+<header class="hero">
+<div class="eyebrow">Data Analyst · Data Engineer · BI</div>
+<h1>Tharshini <i>G S</i></h1>
+<p>Final-year M.Sc. Computer Technology student who turns complex datasets into clear, actionable insights, with hands-on skills in SQL, Python and automated workflows.</p>
+<div class="btns"><a class="btn f" href="#projects">View my work</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="formula">P(insight | data) ∝ P(data | question) · P(question)</div>
+</header>
+
+<section id="about">
+<h2>About <span>me</span></h2>
+<div class="about">
+<div>
+<p>I'm a final-year M.Sc. Computer Technology student at Sri Krishna Arts and Science College, Coimbatore. I'm experienced in database management, data cleaning and building automated workflows, and I enjoy making data easy for stakeholders to act on.</p>
+<p>I'm looking to grow as a Data Analyst, Data Engineer or BI professional, contributing analytical and technical skills to real-world data projects. Alongside analytics, I build with generative AI, multi-agent RAG and federated deep learning.</p>
+<p>I also coordinate placements for my department and previously led the CAT-MAT Club.</p>
+</div>
+<div class="facts" style="grid-template-columns:1fr 1fr">
+<div><b>8.0</b><span>M.Sc. CGPA</span></div>
+<div><b>8.7</b><span>B.Sc. CGPA</span></div>
+<div><b>2</b><span>Internships</span></div>
+<div><b>3</b><span>Major projects</span></div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical <span>skills</span></h2>
+<div class="grid">
+<div class="card"><h3>Data &amp; Analytics</h3><span class="tag">Data Analysis</span><span class="tag">Data Cleaning</span><span class="tag">Data Visualization</span><span class="tag">SQL</span><span class="tag">Microsoft Excel</span><span class="tag">Tableau</span></div>
+<div class="card"><h3>SQL &amp; Databases</h3><span class="tag">Query Optimization</span><span class="tag">Data Integrity</span><span class="tag">Database Management</span></div>
+<div class="card"><h3>Programming</h3><span class="tag">Python (manipulation &amp; automation)</span><span class="tag">JavaScript</span></div>
+<div class="card"><h3>AI &amp; Technology</h3><span class="tag">Generative AI</span><span class="tag">Multi-Agent RAG</span><span class="tag">Federated Deep Learning</span><span class="tag">Cloud Computing</span></div>
+<div class="card"><h3>Web Development</h3><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">React</span><span class="tag">Node.js</span></div>
+<div class="card"><h3>Professional</h3><span class="tag">Research</span><span class="tag">Problem Solving</span><span class="tag">Reporting &amp; Documentation</span><span class="tag">Project Coordination</span><span class="tag">Team Collaboration</span></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Selected <span>projects</span></h2>
+<div class="grid">
+<div class="card"><h3>Adaptive Federated Deep Learning Framework</h3><small>MAJOR PROJECT · IN PROGRESS · 2026–2027</small>
+<p>Privacy-preserving medical image classification across distributed data sources. The framework trains models across sites without sharing raw patient data.</p>
+<span class="tag">Federated learning</span><span class="tag">Deep learning</span><span class="tag">Medical imaging</span></div>
+<div class="card"><h3>AI Research Assistant (Multi-Agent RAG)</h3><small>2026</small>
+<p>An AI-powered assistant that retrieves, analyzes and summarizes research papers, giving context-aware research insights and faster information gathering.</p>
+<span class="tag">Multi-Agent RAG</span><span class="tag">Generative AI</span><span class="tag">LLM</span></div>
+<div class="card"><h3>Pawfect Finder</h3><small>INTERACTIVE PET BREED WEBSITE · 2025</small>
+<p>A responsive site to explore cat and dog breeds, compare breed characteristics and find nearby pet stores to place orders.</p>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive design</span></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience &amp; <span>leadership</span></h2>
+<div class="tl">
+<div><h3>Data Analyst Intern (Cloud Computing)</h3><small>Code C Technologies, Coimbatore · 2026</small>
+<ul><li>Queried and analysed datasets with SQL to find trends and generate actionable business insights.</li><li>Automated repetitive data processing and streamlined reporting workflows using Python.</li><li>Ensured data quality and integrity while collaborating with cross-functional teams.</li><li>Delivered data-driven reports and presentations to communicate findings to stakeholders.</li></ul></div>
+<div><h3>Front End Developer Intern</h3><small>IDM Techpark, Coimbatore · 2024</small>
+<ul><li>Built responsive, interactive web applications with HTML, CSS, JavaScript and modern front-end frameworks.</li><li>Optimized performance and ensured cross-browser compatibility across desktop and mobile.</li></ul></div>
+<div><h3>Placement Coordinator (PG)</h3><small>M.Sc. Computer Technology Department · 2026</small>
+<p>Coordinate communication between students, faculty and recruiters and support placement-related activities.</p></div>
+<div><h3>President, CAT-MAT Club (UG)</h3><small>2024</small>
+<p>Led the club by organizing aptitude training sessions, mock tests, workshops and student engagement activities.</p></div>
+</div>
+</section>
+
+<section id="credentials">
+<h2>Education &amp; <span>credentials</span></h2>
+<div class="grid" style="margin-bottom:34px">
+<div class="card"><h3>M.Sc. Computer Technology</h3><small>2027 · 8.0 CGPA</small><p>Sri Krishna Arts and Science College, Coimbatore</p></div>
+<div class="card"><h3>B.Sc. Computer Science</h3><small>2025 · 8.7 CGPA</small><p>VET Institute of Arts and Science, Erode</p></div>
+</div>
+<div class="cert"><div><b>Google Data Analytics Professional Certificate</b><br><span>Coursera · data cleaning, analysis, visualization, SQL</span></div><em>2026</em></div>
+<div class="cert"><div><b>Smart India Hackathon (SIH)</b><br><span>AI/data-driven solution as part of a student team</span></div><em>2026</em></div>
+<div class="cert"><div><b>Deloitte Australia, Data Analytics Job Simulation</b><br><span>Tableau dashboards, visualization, business insights</span></div><em>2026</em></div>
+<div class="cert"><div><b>Fundamentals of Generative AI</b><br><span>SAWIT.AI learnathon program</span></div><em>2025</em></div>
+<div class="cert"><div><b>National Level Training Program on AR/VR</b><br><span>Department of Computer Science, CHRIST (Deemed-to-be-University)</span></div><em>2025</em></div>
+<div class="cert"><div><b>National Seminar: AI for Sustainable and Inclusive Design</b><br><span>A data-driven approach (hybrid)</span></div><em>2024</em></div>
+<div class="cert"><div><b>Python Developer</b><br><span>Ministry of Micro, Small &amp; Medium Enterprises</span></div><em>2023</em></div>
+</section>
+</main>
+
+<footer id="contact"><main>
+<h2>Let's <span style="color:var(--wine);font-style:italic">talk</span></h2>
+<p>Open to Data Analyst, Data Engineer and BI roles and internships.</p>
+<div class="btns" style="justify-content:center"><a class="btn f" href="mailto:tharshinigs2005@gmail.com">tharshinigs2005@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/tharshini-g-s-aaa9133ba" target="_blank" rel="noopener">LinkedIn</a></div>
+<p style="margin-top:36px">Coimbatore, India · © 2026 Tharshini G S</p>
+</main></footer>
+<script>
+(function(){
+try{
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var bar=document.createElement('div');bar.id='bar';document.body.appendChild(bar);
+addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')'},{passive:true});
+if(reduce)return;
+var sel='section h2,.card,.facts div,.tl>div,.cert,.about>div,footer main>*';
+var els=document.querySelectorAll(sel);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.style.transitionDelay=(t.dataset.d||0)+'ms';t.classList.add('in');io.unobserve(t);if(t.classList.contains('facts')||t.parentNode.classList.contains('facts'))count(t.querySelector('b'))}})},{threshold:.15});
+els.forEach(function(el){var sib=Array.prototype.indexOf.call(el.parentNode.children,el);el.dataset.d=Math.min(sib,5)*90;el.classList.add('rv');io.observe(el)});
+function count(b){if(!b||b.dataset.done)return;b.dataset.done=1;var s=b.textContent,n=parseFloat(s);if(isNaN(n))return;var dec=(s.split('.')[1]||'').length,t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-p,3);b.textContent=(n*e).toFixed(dec);if(p<1)requestAnimationFrame(f);else b.textContent=s})(t0)}
+var eb=document.querySelector('.eyebrow');if(eb){var full=eb.textContent;eb.textContent='';var c=document.createElement('span');c.className='cur';var i=0;eb.appendChild(c);(function tick(){if(i<=full.length){eb.firstChild===c?eb.insertBefore(document.createTextNode(full.slice(0,i)),c):(eb.firstChild.nodeValue=full.slice(0,i));i++;setTimeout(tick,38)}})()}
+}catch(e){}
+})();
+document.getElementById('tg').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');r.setAttribute('data-theme',d==='dark'?'light':'dark')};
+</script>
+</body>
+</html>
